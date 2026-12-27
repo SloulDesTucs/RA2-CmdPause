@@ -28,3 +28,9 @@ Copy-Item "$root\source\cnc-ddraw\ddraw-default.ini","$root\source\cnc-ddraw\LIC
 Copy-Item "$root\Readme.txt","$root\Changelog.txt","$root\Display settings guide.txt","$root\LICENSE" $out
 
 
+
+$notices = Join-Path $source 'licenses'
+New-Item -ItemType Directory -Force $notices | Out-Null
+Copy-Item "$root\source\cnc-ddraw\src\detours\LICENSE.md" "$notices\Microsoft Detours.txt"
+Copy-Item "$root\source\LodePNG license.txt" $notices
+Copy-Item "$root\CODE_SIGNING_POLICY.md" $out
