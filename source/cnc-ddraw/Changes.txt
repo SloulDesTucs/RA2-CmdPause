@@ -1,0 +1,8 @@
+RA2 menu enlargement additions for RA2 - CmdPause by Sloul Des Tucs.
+Based on https://github.com/gitTerebi/cnc-ddraw-ra2
+Upstream: https://github.com/FunkyFr3sh/cnc-ddraw
+Both libraries use the accompanying MIT license.
+ddraw.dll retains the previously bundled build for Yuri's Revenge.
+ddraw-ra2.dll adds OpenGL enlargement of base RA2 menu dialogs.
+RA2 menu cropping checks visible button bounds so the in-battle Options menu keeps its sidebar controls visible.
+RA2 startup artwork uses the centered 800x600 viewport until the first menu appears.

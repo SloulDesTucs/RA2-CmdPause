@@ -1,0 +1,70 @@
+RA2 - CmdPause: display settings guide
+
+RECOMMENDED RA2 SETTINGS
+cnc-ddraw enabled; Borderless fullscreen; Automatic renderer or OpenGL;
+Monitor resolution; Scale RA2 menus.
+Automatic renderer selects OpenGL for base Red Alert 2. Explicit Direct3D9
+and GDI remain available, but do not include the new RA2 menu enlargement.
+
+SEPARATE SETTINGS FOR EACH GAME
+Select Red Alert 2 or Yuri's Revenge before editing Display.
+The dropdowns and Advanced display settings use the selected game's file:
+%LocalAppData%\RA2-CmdPause\ddraw-ra2.ini
+%LocalAppData%\RA2-CmdPause\ddraw-yuri.ini
+Existing shared settings are copied when each profile is first created.
+Reset display settings resets only the selected profile.
+The old shared ddraw.ini is kept for migration.
+
+HOW THE FIX WORKS
+Base RA2 draws an 800x600 menu inside a larger image. Its separate wrapper
+now enlarges that menu and remaps mouse input when fixchilds=5 and OpenGL
+are selected. The full battlefield returns when the menu closes. Loading
+screens may remain small. Yuri Revenge now uses the selected child-window mode. Scale RA2 menus may affect skirmish controls; if options behave unexpectedly, choose Show + hide.
+
+EDITING THE INI
+Advanced display settings opens the selected game's saved INI.
+Close the game before relaunching with new values. Common [ddraw] options:
+
+fullscreen=true
+windowed=true
+renderer=opengl
+fixchilds=5
+inject_resolution=2048x1152
+resolutions=2
+
+fullscreen=true and windowed=true: borderless fullscreen.
+fullscreen=true and windowed=false: exclusive fullscreen.
+fullscreen=false and windowed=true: windowed.
+renderer=auto: automatic choice (OpenGL for RA2 in CmdPause).
+renderer=opengl: explicitly choose OpenGL.
+fixchilds=5: enable menu scaling and child-dialog input mapping.
+inject_resolution: desired battlefield resolution, such as 1920x1080.
+An empty value uses the primary monitor resolution when launched by CmdPause.
+resolutions=2: show the full in-game resolution list.
+
+The launcher copies its selected values to [game] for RA2 or [gamemd] for
+Yuri's Revenge in the temporary game-folder ddraw.ini. Other advanced
+options are preserved. Dropdown changes update their corresponding values.
+The RA2 menu correction fills the output area, stretching its 4:3 artwork.
+
+GAME SPEED
+In RA2 skirmish setup, choose Game Speed 4 for normal pacing. A live test
+measured about 31 simulation frames per second at this setting. Speed 6
+is the maximum and can run extremely fast. CmdPause does not force a speed
+every launch. Game Controls lets you change speed during a battle.
+maxfps controls rendering; it does not replace the game-speed slider.
+
+RESTORING THE INSTALLATION
+Keep the launcher open until the game exits. CmdPause temporarily installs
+the selected wrapper as ddraw.dll and profile as ddraw.ini, then restores
+the previous files and original video resolution. If interrupted, reopen
+CmdPause after closing both games to recover the originals.
+
+TESTED CONFIGURATION
+Steam RA2: borderless fullscreen, OpenGL, 2048x1152, fixchilds=5.
+Menu clicks and skirmish entry were tested on this PC. Different graphics
+hardware and resolutions may behave differently.
+
+YURI'S REVENGE DISPLAY RECOVERY
+The automatic borderless change has been withdrawn after a reported launch regression. On first run, affected installations restore their saved pre-change Yuri display configuration. Resolution and rendering options remain configurable. The bundled Yuri renderer now avoids a redundant fullscreen device reset during menu/battle resolution changes. This applies to Fullscreen with Automatic renderer (Direct3D) or Direct3D 9. New skirmish and return-to-menu tests completed. Please check whether the brief desktop flash has disappeared on your display.
+
