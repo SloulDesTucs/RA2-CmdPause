@@ -8,4 +8,4 @@ The output is in build/. The launcher and native helpers are compiled from the s
 
 GitHub Actions runs the same build and uploads the output as an artifact. Releases should use the artifact from a successful build of the release commit.
 
-See [Code signing policy](CODE_SIGNING_POLICY.md) for signing information. The original user guide and its formatting are in README.txt.
+See [Code signing policy](source/CODE_SIGNING_POLICY.txt) for signing information. The original user guide and its formatting are in README.txt.

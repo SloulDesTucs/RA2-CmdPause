@@ -197,4 +197,4 @@ provided in the “cnc-ddraw” folder. Those notices apply to their respective
 components. Red Alert 2 and Yuri's Revenge remain the property of their rights
 holders.
 
-Code signing policy: CODE_SIGNING_POLICY.md
+Code signing policy: https://github.com/SloulDesTucs/RA2-CmdPause/blob/main/source/CODE_SIGNING_POLICY.txt
