@@ -25,7 +25,7 @@ New-Item -ItemType Directory -Force "$source\cnc-ddraw" | Out-Null
 Copy-Item "$root\source\cnc-ddraw\ddraw.dll" "$source\cnc-ddraw\ddraw-ra2.dll"
 Copy-Item "$root\source\cnc-ddraw-yuri\ddraw.dll" "$source\cnc-ddraw\ddraw.dll"
 Copy-Item "$root\source\cnc-ddraw\ddraw-default.ini","$root\source\cnc-ddraw\LICENSE","$root\source\cnc-ddraw\Changes.txt" "$source\cnc-ddraw"
-Copy-Item "$root\Readme.txt","$root\Changelog.txt","$root\Display settings guide.txt","$root\LICENSE" $out
+Copy-Item "$root\README.txt","$root\CHANGELOG.txt","$root\Display settings guide.txt","$root\LICENSE" $out
 
 
 
