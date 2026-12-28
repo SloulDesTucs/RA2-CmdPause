@@ -1,5 +1,5 @@
-Patch notes
-===========
-- Updated the launcher to show a built-in hotkey list when the files are missing.
-- Increased scroll rate.
-- Building list refresh during pause.
+Patch Notes v1.01
+=================
+- The building list now refreshes while the game is paused.
+- The launcher now displays a built-in hotkey list when the game’s hotkey files are missing.
+- Camera panning with the arrow keybinds now follows the in-game Scroll Rate setting while paused.
